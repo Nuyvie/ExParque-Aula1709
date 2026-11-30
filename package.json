@@ -1,0 +1,10 @@
+{
+  "name": "ex-parque-diversao",
+  "version": "1.0.0",
+  "description": "Exercício Parque de Diversão",
+  "main": "App.js",
+  "scripts": {
+    "start": "node App.js"
+  },
+  "license": "ISC"
+}

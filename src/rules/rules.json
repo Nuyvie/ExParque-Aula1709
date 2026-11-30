@@ -1,0 +1,26 @@
+{
+  "Parque": [
+    {
+      "Brinquedos": [
+        "Casa Assombrada",
+        "Montanha Russa",
+        "Carrinho de bate-bate"
+      ]
+    },
+    {
+      "Restricoes": [
+        {
+          "Brinquedos": [
+            { "nome": "Casa Assombrada", "regras": ["Idade", "Altura"] },
+            { "nome": "Montanha Russa", "regras": ["Altura"] },
+            { "nome": "Carrinho de bate-bate", "regras": [] }
+          ],
+          "Regras": [
+            { "nome": "Idade", "regra": "X > 18" },
+            { "nome": "Altura", "regra": "X >= 170" }
+          ]
+        }
+      ]
+    }
+  ]
+}
